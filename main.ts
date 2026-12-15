@@ -6,8 +6,11 @@ import { join } from "node:path";
 
 const LIMIT = 140;
 
+// Revision: the draft's flat "ended up in some family photos" became briefly
+// becoming "an uncle" in three of them — a specific borrowed role reads like
+// a real embarrassed report; the em dash gives the apology its own beat.
 const entry =
-  "Sorry I'm late, I was stuck behind a wedding procession and ended up in some family photos.";
+  "Sorry I'm late — I got stuck behind a wedding procession and briefly became an uncle in three different family photos.";
 
 if (entry.trim() !== entry || entry.length < 1 || entry.length > LIMIT) {
   throw new Error(`Entry must be trimmed and 1-${LIMIT} characters, got ${entry.length}`);
